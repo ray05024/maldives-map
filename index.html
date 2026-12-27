@@ -51,7 +51,7 @@ h3{font-size:19px;margin-top:32px}
 .in{background:#d3f3e6;color:#07573f}.ai{background:#dcefff;color:#0c4a78}.pay{background:#ffe3dc;color:#8f2413}.ask{background:#fff0c2;color:#6b4c00}
 ol.plan{list-style:none;padding:0;margin-top:10px}
 ol.plan li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
-ol.plan b{color:var(--deep)}
+ol.plan b{color:var(--deep)}ol.gift li{grid-template-columns:76px minmax(0,1fr)}
 .chk{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .chk input{width:22px;height:22px;margin:2px 0;accent-color:var(--deep)}
 .chk small{display:block;color:var(--soft);font-size:14px;line-height:1.5}
@@ -102,48 +102,52 @@ m:{name:'Meyyafushi',atoll:'拉薇亞尼環礁（Lhaviyani）',nights:'4 晚，�
  {id:'m-villa',n:'滑梯水上別墅',s:'我們的房間',cat:'bed',pay:'in',at:[480,335],to:[118,150],lb:'b',d:'私人泳池，加上直接滑進潟湖的滑梯。迷你吧的飲品和零食每天補充。',tip:'先跟旅行社確認拿到的是哪一種有滑梯的房型，詳見「我們的清單」。'},
  {id:'m-sand',n:'長沙洲',s:'沙洲',cat:'love',pay:'ai',at:[330,85],to:[262,66],lb:'r',d:'島的西北端是一條伸進海裡的白沙，很適合拍照。合約送 15 分鐘拍照和 1 張電子檔，可以考慮約在這裡。',tip:'沙洲的形狀會隨潮汐和季節改變。'},
  {id:'m-padel',n:'水上板式網球',s:'板式網球',cat:'fun',pay:'in',at:[592,150],to:[312,148],lb:'b',d:'蓋在海上的 padel 球場。每棟別墅每天可以免費使用 1 小時。',tip:'球拍和球要另租：30 美金++，含 2 支球拍、3 顆球。場地要預約。'},
- {id:'m-sky',n:'Sky Bar 與 Raagu 日落酒吧',s:'高空泳池酒吧',cat:'eat',pay:'ai',at:[612,245],to:[330,198],lb:'b',h:'10:00–23:00',d:'Sky Bar 限成人，有玻璃底無邊際泳池和下沉式座位。旁邊的 Raagu 是露天日落酒吧，16:00–18:00 供應西班牙小點。',tip:'傍晚先到 Raagu 吃小點看夕陽，再上 Sky Bar。Sky Bar 要預約。'},
+ {id:'m-sky',n:'Sky Bar 與 Raagu 日落酒吧',s:'高空泳池酒吧',cat:'eat',pay:'ai',at:[612,245],to:[330,198],lb:'b',h:'10:00–23:00',d:'Sky Bar 限成人，有玻璃底無邊際泳池和下沉式座位。旁邊的 Raagu 是露天日落酒吧，同樣限成人，16:00–18:00 供應西班牙小點。',tip:'傍晚先到 Raagu 吃小點看夕陽，再上 Sky Bar。Sky Bar 要預約。'},
  {id:'m-alif',n:'Alif 亞洲餐廳',s:'Alif 亞洲菜',cat:'eat',pay:'in',at:[660,228],to:[330,248],lb:'b',h:'午餐 12:30–15:00，晚餐 18:30–21:30',d:'泰國、中國、印度、印尼和馬爾地夫風味。合約寫入住滿 4 晚可享一次。',tip:'要預約。隔壁的 Sukun 鐵板燒 19:00–22:00，需自費。'},
  {id:'m-spa',n:'Veyoge 水上 Spa',s:'水上 Spa',cat:'spa',pay:'in',at:[768,252],to:[330,298],lb:'b',h:'10:00–19:00',d:'每人送一次 30 分鐘足部按摩。旁邊就是水上健身中心和瑜珈亭，團體瑜珈照每週課表上課。',tip:'到島當天就先約，時段比較好選。'},
  {id:'m-rec',n:'休閒中心與球場',s:'保齡球、攀岩',cat:'fun',pay:'in',at:[890,380],to:[330,350],lb:'b',d:'有撞球、桌球、桌遊、攀岩牆、滑板坡道、羽球和網球場。24 小時咖啡廳 Hatharu Dhan 也在這裡，半夜餓了可以來。',tip:'迷你保齡球要付費：30 美金++，30 分鐘。'},
- {id:'m-bubble',n:'Bubble 水下餐廳',s:'Bubble 水下餐廳',cat:'eat',pay:'in',at:[604,590],to:[58,262],lb:'b',h:'午餐 12:30–15:00，晚餐 18:30–21:30',d:'坐在海面下吃飯，魚就在窗外游。只有 12 個座位，合約送一次午餐或晚餐。',tip:'選午餐光線好，看魚最清楚。官網寫這家要另外付費，訂位時請說明房價已含一次。'},
+ {id:'m-bubble',n:'Bubble 水下餐廳',s:'Bubble 水下餐廳',cat:'eat',pay:'in',at:[604,590],to:[58,262],lb:'b',h:'午餐 12:30–15:00，晚餐 18:30–21:30',d:'坐在海面下吃飯，魚就在窗外游。只有 12 個座位，合約送一次午餐或晚餐。',tip:'選午餐光線好，看魚最清楚。這家平常要另外付費，我們是住滿 4 晚的贈禮，訂位時請說明。'},
  {id:'m-thaana',n:'Thaana 地中海餐廳',s:'Thaana 地中海菜',cat:'eat',pay:'in',at:[572,565],to:[70,206],lb:'b',h:'午餐 12:30–15:00，晚餐 18:30–21:30',d:'水上餐廳，吃海鮮、肉類和香草沙拉。合約寫入住滿 4 晚可享一次。',tip:'同一座棧橋上的 Raa 酒窖有品酒（17:00–18:00），需自費預約。'},
  {id:'m-dinner',n:'沙灘晚餐與星空電影',s:'沙灘晚餐',cat:'love',pay:'pay',at:[860,540],to:[96,340],lb:'b',near:1,d:'度假村可以安排沙灘燭光晚餐、星空電影、叢林電影院、漂浮早餐和私人卡拉 OK。',tip:'價格要問島上管家。只選一樣的話，漂浮早餐可以在自己的泳池吃，最省事。'},
- {id:'m-baa',n:'Baa 主酒吧與泳池',s:'主泳池、酒吧',cat:'eat',pay:'ai',at:[1052,645],to:[118,412],lb:'b',h:'10:00–23:00',d:'沙灘邊的主泳池和酒吧，每天有表演或現場音樂。14:30–16:00 有輕食。'},
+ {id:'m-baa',n:'Baa 主酒吧與泳池',s:'主泳池、酒吧',cat:'eat',pay:'ai',at:[1052,645],to:[118,412],lb:'b',h:'10:00–23:00',d:'沙灘邊的主泳池和酒吧，每天有表演或現場音樂。14:30–16:00 有輕食。香檳、葡萄酒、調酒、下午茶和冰淇淋都無限量。'},
  {id:'m-fili',n:'Fili 自助餐廳',s:'Fili 自助餐',cat:'eat',pay:'in',at:[1125,635],to:[118,466],lb:'b',h:'早 7:00–10:00，午 12:30–14:30，晚 18:30–21:00',d:'每天三餐都能來的主餐廳，晚餐會輪換主題。'},
- {id:'m-water',n:'水上活動與潛水中心',s:'獨木舟、潛水',cat:'sea',pay:'in',at:[1270,620],to:[318,470],lb:'b',d:'立槳、獨木舟、風帆和浮潛裝備都免費。潛水、水上摩托車等機動項目自費，潛水從新手到進階都有課。',tip:'風帆要有經驗或證照才能借。'},
+ {id:'m-class',n:'調酒大師班與烹飪課',s:'調酒、烹飪課',cat:'fun',pay:'ai',at:null,to:[176,540],lb:'b',near:1,d:'全包套裝包含團體烹飪課和雞尾酒調製大師班，團體瑜珈也免費。',tip:'上課時間和地點看島上的每週活動表，到島後先登記。'},
+ {id:'m-water',n:'水上活動與潛水中心',s:'獨木舟、潛水',cat:'sea',pay:'in',at:[1270,620],to:[318,470],lb:'b',d:'立槳、獨木舟、風帆和浮潛裝備都免費。潛水、水上摩托車等機動項目自費，潛水從新手到進階都有課。',tip:'風帆要有證照才能借。透明獨木舟不在免費範圍。'},
  {id:'m-reef',n:'島礁浮潛',s:'島礁浮潛',cat:'sea',pay:'in',at:[1160,400],to:[340,412],lb:'b',near:1,d:'住客說離沙灘約 20 公尺就是礁石斷層，常見熱帶魚、海龜和魟魚。潛水中心有珊瑚復育區導覽。',tip:'下水前先問潛水中心當天水流，以及從哪裡下水。不要單獨浮潛。'},
- {id:'m-trip',n:'出海行程四選一',s:'海豚、日落出海',cat:'sea',pay:'in',at:null,to:[62,540],lb:'b',near:1,d:'合約送每人一次拼團出海。訂房網站列的選項有島礁浮潛、追海豚、日落巡航、日落釣魚。',tip:'Pullman 已經送日落巡航，所以這裡可以選追海豚或釣魚。另有夜間浮潛、找海龜和居民島參觀，都是自費。'},
+ {id:'m-trip',n:'出海行程四選一',s:'海豚、日落出海',cat:'sea',pay:'in',at:null,to:[62,540],lb:'b',near:1,d:'住 4 晚送每人一次拼團出海，從浮潛、日落巡航、追海豚、日落海釣選一樣。',tip:'Pullman 也送日落巡航，所以這裡可以選追海豚或海釣。遇到天氣不好沒出海不會退費，盡量排在前幾天。另有夜間浮潛、找海龜和居民島參觀，都是自費。'},
  ],
+ gifts:[['蜜月禮','床飾、果籃、氣泡酒。需要 12 個月內的結婚證書。'],['週年禮','內容和蜜月禮相同，週年日要在入住期間內。'],['生日禮','床飾和蛋糕，生日要在入住期間內。'],['住滿 4 晚','Bubble 水下餐廳一次、15 分鐘拍照含 1 張電子檔、每人 30 分鐘足部按摩。']],
  plan:[['抵達日','水上飛機降落後先約好 Bubble、Alif、Thaana、Spa 和出海行程。傍晚到 Raagu 看夕陽。'],['第 2 天','早上島礁浮潛，中午吃 Bubble 水下午餐，下午玩別墅滑梯。'],['第 3 天','上午打板式網球，下午足部按摩，傍晚出海追海豚。晚餐 Alif。'],['第 4 天','清晨到沙洲拍照，下午立槳或獨木舟，晚餐 Thaana。'],['離島日','前一晚先到櫃台結帳。早餐後搭水上飛機回馬列。']]},
-p:{name:'Pullman',atoll:'嘎夫阿里夫環礁（Gaafu Alifu）',nights:'4 晚，沙灘別墅 2 晚＋水上別墅 2 晚',go:'馬列機場搭國內線約 55 分鐘到 Kooddoo，再轉快艇約 15 分鐘',map:'https://www.google.com/maps/search/?api=1&query=0.8438854,73.4089357',
+p:{name:'Pullman',atoll:'嘎夫阿里夫環礁（Gaafu Alifu）',nights:'4 晚，沙灘別墅 2 晚＋水上別墅 2 晚',go:'馬列機場搭國內線約 55–65 分鐘到 Kooddoo，再轉快艇約 15–20 分鐘',map:'https://www.google.com/maps/search/?api=1&query=0.8438854,73.4089357',
  intro:'靠近赤道的 18 公頃大島，島中央有少見的天然湖，可以騎單車慢慢逛。3 間餐廳都不限次數。',
  spots:[
  {id:'p-sand',n:'沙洲',s:'沙洲',cat:'love',pay:'ask',at:[.85263,73.40452],to:[66,44],lb:'r',d:'島北邊外海的小沙洲，在度假村地圖上標為 Sand Bank。',tip:'怎麼過去、要不要付費，到島後問活動櫃台。'},
  {id:'p-pano',n:'Panorama 草坪與海上餐亭',s:'海上雙人晚餐',cat:'love',pay:'pay',at:[.851,73.4058],to:[196,72],lb:'b',d:'島的最北端。草坪兩側各有一座伸進海裡的小餐亭，名字就叫 Romeo 和 Juliet，可以包下來吃雙人晚餐。',tip:'空拍機只能在 Panorama 海灘飛，而且要事先向櫃台申請。'},
  {id:'p-beach',n:'沙灘泳池別墅',s:'沙灘別墅（2 晚）',cat:'bed',pay:'in',at:[.84765,73.40893],to:[296,138],lb:'b',near:1,d:'240 平方公尺，附私人泳池，走出去就是沙灘。',tip:'圖釘標的是東側沙灘別墅區，實際房號入住時才知道。'},
- {id:'p-phat',n:'Phat Chameleon 花園餐廳',s:'Phat Chameleon',cat:'eat',pay:'in',at:[.848,73.4077],to:[64,132],lb:'b',h:'晚餐 19:00–22:00，週五公休',d:'以蔬食為主的馬爾地夫和亞洲菜，也有海鮮。單點式，不限次數。',tip:'要預約，記得避開星期五。'},
- {id:'p-mel',n:'Mélange 主餐廳',s:'Mélange 自助餐',cat:'eat',pay:'in',at:[.8474,73.4071],to:[56,184],lb:'b',h:'早 7:00–10:00，午 12:30–14:30，晚 19:00–22:00',d:'面海的自助餐廳，有 6 座現場料理檯，不限次數。'},
- {id:'p-hub',n:'The Hub 主泳池酒吧',s:'泳池酒吧',cat:'eat',pay:'ai',at:[.84672,73.40732],to:[52,236],lb:'b',h:'10:00–23:00',d:'沙灘旁的主泳池和酒吧。18:30–22:00 有現場樂團，週日除外。',tip:'主泳池可以申請水肺體驗，先在淺水試試看。'},
- {id:'p-saff',n:'Saffron Affair 日落酒吧',s:'日落酒吧',cat:'eat',pay:'ai',at:[.8461,73.4067],to:[56,288],lb:'b',h:'14:00–01:00',d:'蓋在西側海上的酒吧，正對夕陽。16:00–19:00 有下酒小點，晚上有 DJ。'},
+ {id:'p-phat',n:'Phat Chameleon 花園餐廳',s:'Phat Chameleon',cat:'eat',pay:'in',at:[.848,73.4077],to:[64,132],lb:'b',h:'晚餐 19:00–22:00，週五公休',d:'以蔬食為主的馬爾地夫和亞洲菜，也有海鮮。單點式，不限次數。',tip:'要預約。合約和官方資料都寫週五公休，旅行社網頁另外寫週一也休，訂位時順便問。'},
+ {id:'p-mel',n:'Mélange 主餐廳',s:'Mélange 自助餐',cat:'eat',pay:'in',at:[.8474,73.4071],to:[56,184],lb:'b',h:'早 7:00–10:00，午 12:30–14:30，晚 19:00–22:00',d:'面海的自助餐廳，有 6 座現場料理檯，不限次數。晚餐有主題之夜。',tip:'龍蝦要另外按克數收費，點之前先問價格。'},
+ {id:'p-hub',n:'The Hub 主泳池酒吧',s:'泳池酒吧',cat:'eat',pay:'ai',at:[.84672,73.40732],to:[52,236],lb:'b',h:'10:00–23:00',d:'沙灘旁的主泳池和酒吧。18:30–22:00 有現場樂團，週日除外。',tip:'主泳池每天有免費的潛水練習體驗，沒潛過也可以試。'},
+ {id:'p-saff',n:'Saffron Affair 日落酒吧',s:'日落酒吧',cat:'eat',pay:'ai',at:[.8461,73.4067],to:[56,288],lb:'b',h:'14:00–01:00',d:'蓋在西側海上的酒吧，正對夕陽。16:00–19:00 有下酒小點，晚上有 DJ。',tip:'三間酒吧會在不同時段供應下午茶、當地小吃、冰淇淋和水煙，以島上公告為準。'},
  {id:'p-lake',n:'天然湖與單車環島',s:'天然湖、單車',cat:'fun',pay:'in',at:[.8463,73.408],to:[222,196],lb:'b',d:'島中央有天然湖，湖上有座 L’amour Bridge。住宿期間單車免費，沿著林間沙路可以繞整座島。',tip:'一早或傍晚騎比較涼。'},
  {id:'p-fit',n:'健身、Skillz 與球場',s:'瑜珈、網球',cat:'fun',pay:'ai',at:[.8429,73.40875],to:[236,322],lb:'b',d:'24 小時健身房、日出瑜珈、水中有氧、Zumba、沙灘排球和網球場。Skillz 裡有卡拉 OK 和高爾夫模擬器，要先預約。'},
- {id:'p-souq',n:'Souq Oven 與 Sol Rising',s:'水上地中海餐廳',cat:'eat',pay:'in',at:[.846,73.4109],to:[336,226],lb:'b',h:'午餐 12:00–14:00，晚餐 19:00–22:00',d:'東側海上的地中海餐廳，不限次數，要預約。隔壁的 Sol Rising 有泳池，07:00–09:30 供應健康早餐，10:00–23:00 是酒吧。',tip:'這一側看日出，找一天早起來 Sol Rising 吃早餐。'},
- {id:'p-spa',n:'Pullman 水上 Spa',s:'水上 Spa',cat:'spa',pay:'in',at:[.8458,73.4105],to:[344,292],lb:'b',h:'約 9:00–20:00，以現場為準',d:'合約送一次 30 分鐘雙人 Spa，需要預約。'},
+ {id:'p-souq',n:'Souq Oven 與 Sol Rising',s:'水上地中海餐廳',cat:'eat',pay:'in',at:[.846,73.4109],to:[336,226],lb:'b',h:'午餐 12:00–14:00，晚餐 19:00–22:00',d:'東側海上的地中海餐廳，午餐和晚餐都不限次數，要預約。隔壁的 Sol Rising 有泳池，07:00–09:30 供應早餐（全包已含），10:00–23:00 是酒吧。',tip:'這一側看日出，找一天早起來 Sol Rising 吃早餐。'},
+ {id:'p-spa',n:'Pullman 水上 Spa',s:'水上 Spa',cat:'spa',pay:'in',at:[.8458,73.4105],to:[344,292],lb:'b',h:'約 9:00–20:00，以現場為準',d:'合約送一次 30 分鐘雙人 Spa。',tip:'只能到島後預約，而且限 9/30 前入住。詳見「我們的清單」。'},
  {id:'p-dive',n:'Suvadiva 潛水中心',s:'潛水、水上摩托車',cat:'sea',pay:'pay',at:[.8431,73.4069],to:[70,354],lb:'b',h:'8:30–18:00',d:'PADI 五星潛水中心，環礁有 26 個潛點，官方說最多可見 13 種鯊魚。水上摩托車等機動項目也在這裡。',tip:'持證潛水要帶潛水證，也必須有潛水保險，沒有的話可以現場買短期險。'},
- {id:'p-sup',n:'立槳與獨木舟',s:'立槳、獨木舟',cat:'sea',pay:'in',at:null,to:[84,416],lb:'b',near:1,d:'每人每天免費 1 小時，在潟湖裡划，水淺又平靜。'},
+ {id:'p-sup',n:'立槳與獨木舟',s:'立槳、獨木舟',cat:'sea',pay:'in',at:null,to:[84,416],lb:'b',near:1,d:'每人每天免費 1 小時，在潟湖裡划，水淺又平靜。',tip:'免費的是器材，不包含教練課。'},
  {id:'p-ocean',n:'水上泳池別墅',s:'水上別墅（2 晚）',cat:'bed',pay:'in',at:[.8395,73.4097],to:[318,440],lb:'b',near:1,d:'165 平方公尺，附私人泳池，從露台直接下潟湖。',tip:'水上別墅分在南側環形棧橋和東側棧橋，想看日落可以備註南側朝西。'},
- {id:'p-cruise',n:'雙人日落巡航',s:'日落巡航',cat:'love',pay:'in',at:null,to:[62,486],lb:'b',near:1,d:'合約送一次，需要預約，依天氣安排。',tip:'排在前兩天，遇到壞天氣還有機會改期。'},
+ {id:'p-float',n:'泳池漂浮早餐',s:'漂浮早餐',cat:'love',pay:'pay',at:null,to:[322,376],lb:'b',near:1,d:'早餐放在漂浮托盤上，送到自己的泳池裡吃。付費預訂泳池房型可享 5 折，我們兩種房都是泳池房。',tip:'如果泳池房是免費升級來的，就不能打折。'},
+ {id:'p-cruise',n:'雙人日落巡航',s:'日落巡航',cat:'love',pay:'in',at:null,to:[62,486],lb:'b',near:1,d:'合約送一次，依天氣安排。',tip:'只能到島後預約，而且限 9/30 前入住。排在前兩天，遇到壞天氣還有機會改期。'},
  {id:'p-trip',n:'浮潛與出海行程',s:'浮潛找海龜',cat:'sea',pay:'pay',at:null,to:[322,516],lb:'b',near:1,d:'有海龜浮潛、夜間浮潛、追海豚和無人島浮潛，也可以包船客製。面鏡、呼吸管和蛙鞋免費借。',tip:'住客評價不一：有人天天看到海龜和礁鯊，也有人說潟湖太淺，要搭船才到得了好礁區。先問潛水中心。'},
  ],
+ gifts:[['蜜月禮','床上佈置、氣泡酒一瓶、島上攝影 85 折。要住滿 4 晚，並有 6 個月內的結婚證書。'],['週年禮','內容和蜜月禮相同，入住日期要在週年日前後 15 天內（請旅行社確認算法）。'],['生日禮','床上佈置和生日蛋糕，生日要在入住期間內。']],
  plan:[['抵達日','國內線轉快艇。先約好 Spa、日落巡航和兩間單點餐廳，傍晚去 Saffron Affair。'],['第 2 天','騎單車環島看天然湖，下午划立槳，傍晚日落巡航。晚餐 Mélange。'],['第 3 天','上午搬到水上別墅，下午雙人 Spa，晚餐 Souq Oven。'],['第 4 天','早起到 Sol Rising 看日出吃早餐，接著出海浮潛。晚餐 Phat Chameleon（遇到週五就對調）。'],['離島日','快艇回 Kooddoo，搭國內線到馬列。']]}
 };
 const TODO=[
 ['日期、航班與先後順序','合約上的日期還是空白。水上飛機只在白天飛，太晚到馬列就要在機場附近住一晚。'],
-['Meyyafushi 到底是哪一種滑梯房','合約寫「Water Pool Villa with Slide」。度假村資料裡，一般的 Water Pool Villa（801–826）沒有標滑梯；有滑梯的是兩房 Villa（701–706）和 Water Pool Suite（901–910）。請旅行社在確認函寫清楚。'],
-['Bubble 免費一次要寫進確認函','官網寫 Bubble 需另外付費，合約則送一次午餐或晚餐。'],
-['Pullman 的 Spa 和日落巡航要寫進確認函','度假村公開的標準禮遇，是住 7 晚以上才送日落巡航。我們住 4 晚，靠的是合約這條。'],
-['蜜月禮的證明文件','兩座島都要事先申請並附證明，問清楚收哪一種文件、結婚多久內有效。'],
+['Meyyafushi 到底是哪一種滑梯房','合約寫「Water Pool Villa with Slide」。度假村資料裡，一般的 Water Pool Villa（801–826）沒有標滑梯；有滑梯的是兩房 Villa（701–706）和 Water Pool Suite（901–910）。旅行社網頁列出的滑梯房是後者，但還是請他們在確認函寫清楚。'],
+['Pullman 的入住日要在 9/30 以前','免費的雙人 Spa 和日落巡航註明「限 9/30 前入住」，合約沒有寫這個期限，也沒寫是哪一年。如果會在 10 月以後入住，先問旅行社還有沒有送。'],
+['結婚證書的日期','Pullman 要 6 個月內，Meyyafushi 要 12 個月內。以較短的 6 個月來安排登記和入住日期，並準備英文版。'],
+['Bubble 免費一次要寫進確認函','旅行社資料寫這是住滿 4 晚的額外贈禮，但一般套裝不含，寫進確認函到島上比較好溝通。'],
 ['準備燃油附加費','Pullman 國內線每人單程 39 美金，在島上付。兩人來回共 156 美金。'],
 ['Pullman 換房安排','先沙灘 2 晚、再水上 2 晚。問清楚換房當天幾點退房、行李誰搬。']];
 
@@ -207,15 +211,15 @@ const home=()=>{const Q=([la,lo])=>[(lo-72.600)*105+12,(5.850-la)*105+14],m=Q([5
  ${[m,p].map(q=>`<circle cx="${f(q[0])}" cy="${f(q[1])}" r="6" fill="#f0503c" stroke="#fff" stroke-width="2"/>`).join('')}<circle cx="${f(v[0])}" cy="${f(v[1])}" r="5" fill="#fff"/>
  <g font-size="14"><text x="${f(v[0]+12)}" y="${f(v[1]+19)}" font-weight="600">馬列機場</text>
  <text x="286" y="212" text-anchor="middle" font-size="21" font-weight="700">Meyyafushi</text><text x="286" y="233" text-anchor="middle">4 晚，水上飛機 35 分鐘</text>
- <text x="286" y="588" text-anchor="middle" font-size="21" font-weight="700">Pullman</text><text x="286" y="609" text-anchor="middle">4 晚，國內線 55 分鐘</text><text x="286" y="628" text-anchor="middle">＋快艇 15 分鐘</text></g></svg></section>
+ <text x="286" y="588" text-anchor="middle" font-size="21" font-weight="700">Pullman</text><text x="286" y="609" text-anchor="middle">4 晚，國內線約 1 小時</text><text x="286" y="628" text-anchor="middle">＋快艇 15–20 分鐘</text></g></svg></section>
  <section class="body"><h2>兩座島怎麼分工</h2>${['m','p'].map(i=>`<h3>${ISL[i].name}</h3><p class="meta">${ISL[i].nights}</p><p>${ISL[i].intro}</p><a class="lnk" href="#${i}">看島上可以玩什麼</a>`).join('')}
  <h3>不用再花錢的重點</h3><p class="meta">以合約為準，大多要預約。</p><div>${['m-bubble','m-spa','m-trip','p-spa','p-cruise','p-lake'].map(i=>row(find(i))).join('')}</div>${src}</section></div>`};
-const src=`<p class="src">活動與營業時間整理自 <a href="https://www.meyyafushi.com/experiences/">Meyyafushi 官網</a>、<a href="https://meyyafushi.bestdivesmaldives.com/excursions">Best Dives Meyyafushi</a>、<a href="https://aiescapes.com/maldives/meyyafushi-maldives">Ai Escapes</a>、<a href="https://www.pullmanmaldivesmaamutaa.com/">Pullman 官網</a>與其 <a href="https://irp.cdn-website.com/f718a288/files/uploaded/pullman-maldives-maamutaa-fact-sheet.pdf">Fact Sheet</a>，查詢日期 2026 年 12 月 26 日，實際以島上公告為準。住客評價來自 Tripadvisor。地圖資料 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者；設施位置依度假村地圖重繪，為約略位置。</p>`;
+const src=`<p class="src">活動與營業時間整理自 <a href="https://www.meyyafushi.com/experiences/">Meyyafushi 官網</a>、<a href="https://meyyafushi.bestdivesmaldives.com/excursions">Best Dives Meyyafushi</a>、<a href="https://aiescapes.com/maldives/meyyafushi-maldives">Ai Escapes</a>、<a href="https://www.pullmanmaldivesmaamutaa.com/">Pullman 官網</a>與其 <a href="https://irp.cdn-website.com/f718a288/files/uploaded/pullman-maldives-maamutaa-fact-sheet.pdf">Fact Sheet</a>，以及旅行社提供的套裝內容，整理日期 2026 年 12 月 27 日，實際以島上公告為準。住客評價來自 Tripadvisor。地圖資料 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者；設施位置依度假村地圖重繪，為約略位置。</p>`;
 const island=k=>{const I=ISL[k];app.innerHTML=`<div class="split"><section class="stage zoom"><svg viewBox="0 0 400 600" role="group" aria-label="${I.name} 俯視圖">${ART[k]}${I.spots.map(s=>pin(k,s)).join('')}${compass(k=='m'?60:0)}</svg></section>
  <section class="body"><h2>${I.name}</h2><p class="meta">${I.atoll}<br>${I.nights}<br>${I.go}</p><p style="margin-top:10px">${I.intro}</p><a class="lnk" href="${I.map}" target="_blank" rel="noopener">在 Google 地圖打開</a>
  <div class="chips" role="group" aria-label="篩選">${[['all','全部'],['in','合約已含'],...Object.entries(CAT).filter(c=>c[0]!='bed').map(([a,b])=>[a,b[0]])].map(([a,b],i)=>`<button data-f="${a}" class="${i?'':'on'}" aria-pressed="${!i}">${b}</button>`).join('')}</div>
  <div id="rows">${I.spots.map(row).join('')}</div><p class="meta" style="font-size:14px">虛線或沒有連線的圖釘是示意位置。</p>
- <h3>4 晚可以這樣排</h3><ol class="plan">${I.plan.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol>${src}</section></div>`};
+ <h3>可以申請的禮遇</h3><ol class="plan gift">${I.gifts.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol><h3>4 晚可以這樣排</h3><ol class="plan">${I.plan.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol>${src}</section></div>`};
 const list=()=>{const W=k=>ISL[k].spots.filter(s=>want[s.id]);
  app.innerHTML=`<section class="body"><h2>想做的事</h2><p class="meta">點愛心加進來。清單存在這支手機的瀏覽器裡，不會同步到另一支。</p>${['m','p'].map(k=>`<h3>${ISL[k].name}</h3>${W(k).map(row).join('')||`<p class="meta">還沒有選。<a class="lnk" href="#${k}">去地圖挑</a></p>`}`).join('')}
  <h3>出發前要確認</h3>${TODO.map(([a,b],i)=>`<label class="chk"><input type="checkbox" id="td${i}" data-d="${i}" ${done[i]?'checked':''}><span><b>${a}</b><small>${b}</small></span></label>`).join('')}</section>`};
